@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ram Siddhaarth LJ | Electronics & Communication Engineer Portfolio</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Professional portfolio of Ram Siddhaarth LJ, an Electronics and Communication Engineer specializing in Embedded Systems, IoT, Cybersecurity, and Hardware Design. View projects, education, and experience.">
+    <meta name="keywords" content="Ram Siddhaarth LJ, Electronics Engineer, ECE, Embedded Systems, IoT, Cybersecurity, Verilog, Arduino, ESP32, Portfolio">
+    <meta name="author" content="Ram Siddhaarth LJ">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ram Siddhaarth LJ | Electronics & Communication Engineer">
+    <meta property="og:description" content="Explore my portfolio featuring innovative projects in Embedded Systems, IoT, and Digital Electronics.">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Ram Siddhaarth LJ | Electronics & Communication Engineer">
+    <meta property="twitter:description" content="Explore my portfolio featuring innovative projects in Embedded Systems, IoT, and Digital Electronics.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Background SVG Circuit Grid for Premium Aesthetic -->
+    <div class="circuit-bg" aria-hidden="true">
+        <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+                    <path d="M 60 0 L 0 0 0 60" fill="none" stroke="var(--grid-line)" stroke-width="1" />
+                    <circle cx="60" cy="0" r="2" fill="var(--grid-node)" />
+                    <circle cx="0" cy="0" r="2" fill="var(--grid-node)" />
+                </pattern>
+                <pattern id="circuit-lines" width="200" height="200" patternUnits="userSpaceOnUse">
+                    <path d="M 0 50 L 50 50 L 80 80 L 150 80 L 170 100 L 200 100" fill="none" stroke="var(--circuit-accent)" stroke-width="1.5" stroke-dasharray="5 5" />
+                    <circle cx="50" cy="50" r="3" fill="var(--color-primary)" />
+                    <circle cx="150" cy="80" r="3" fill="var(--color-primary)" />
+                </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#grid)" opacity="0.4" />
+            <rect width="100%" height="100%" fill="url(#circuit-lines)" opacity="0.25" />
+        </svg>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" id="nav-logo">
+                <span class="logo-accent">&lt;</span>RSLJ<span class="logo-accent"> /&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link active">Profile</a>
+                <a href="#experience" class="nav-link">Timeline</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#certifications" class="nav-link">Achievements</a>
+                <a href="#contact" class="nav-link nav-btn">Contact Me</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <i data-lucide="moon" class="theme-icon-dark"></i>
+                    <i data-lucide="sun" class="theme-icon-light"></i>
+                </button>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open Mobile Navigation">
+                    <i data-lucide="menu" class="menu-icon-open"></i>
+                    <i data-lucide="x" class="menu-icon-close"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section centered-hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge reveal">
+                        <i data-lucide="cpu" class="badge-icon"></i>
+                        <span>Electronics & Communication Graduate</span>
+                    </div>
+                    <h1 class="hero-title reveal">
+                        Ram Siddhaarth <span class="text-gradient">LJ</span>
+                    </h1>
+                    <h2 class="hero-subtitle reveal">Electronics and Communication Engineer</h2>
+                    <p class="hero-desc reveal">
+                        Electronics and Communication Engineering graduate with a strong foundation in embedded systems, IoT, microcontrollers, and digital electronics. Experienced through internships and academic projects in cybersecurity, automation, and embedded system design. Passionate about solving real-world engineering problems and eager to contribute as an Electronics Engineer while continuously enhancing technical expertise.
+                    </p>
+                    
+                    <div class="hero-actions reveal">
+                        <a href="assets/resume_placeholder.pdf" class="btn btn-primary" download="Ram_Siddhaarth_Resume.pdf" id="btn-download-resume">
+                            <i data-lucide="download"></i>
+                            <span>Download Resume</span>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i data-lucide="mail"></i>
+                            <span>Contact Me</span>
+                        </a>
+                    </div>
+                    
+                    <div class="hero-socials reveal">
+                        <a href="https://www.linkedin.com/in/ramsiddhaarth-l-j-194518290/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                        <a href="mailto:ramsiddhaarth.27ec@licet.ac.in" aria-label="Email Me">
+                            <i data-lucide="mail"></i>
+                        </a>
+                        <a href="tel:+919361317271" aria-label="Call Me">
+                            <i data-lucide="phone"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-down-indicator" aria-label="Scroll to Profile Section">
+                <span class="scroll-down-mouse">
+                    <span class="scroll-down-wheel"></span>
+                </span>
+                <span class="scroll-down-text">Scroll Down</span>
+            </a>
+        </section>
+
+        <!-- Profile Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Professional Profile</h2>
+                    <div class="section-subtitle">A summary of my core background and career objective.</div>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text-column reveal">
+                        <h3 class="about-heading">Engineering Mindset & Professional Objective</h3>
+                        <p class="about-paragraph">
+                            With a rigorous academic training in Electronics and Communication Engineering, I focus on integrating hardware systems, network interfaces, and digital logic. My experience spanning cybersecurity audits and transport infrastructure automation gives me an analytical edge in writing robust firmware and developing secure devices.
+                        </p>
+                        
+                        <div class="highlights-grid">
+                            <div class="highlight-item">
+                                <div class="highlight-icon-box">
+                                    <i data-lucide="cpu"></i>
+                                </div>
+                                <div class="highlight-content">
+                                    <h4>Embedded Systems & IoT</h4>
+                                    <p>Solid foundation in microcontroller architectures (ESP32, Arduino) and digital design pipelines.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon-box">
+                                    <i data-lucide="shield-check"></i>
+                                </div>
+                                <div class="highlight-content">
+                                    <h4>Cybersecurity & Auditing</h4>
+                                    <p>Hands-on exposure to vulnerability assessments (Burp Suite) and threat modeling software architectures.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon-box">
+                                    <i data-lucide="binary"></i>
+                                </div>
+                                <div class="highlight-content">
+                                    <h4>Hardware Description</h4>
+                                    <p>Knowledge of digital electronics, synthesis design flows, and writing HDL hardware blocks using Verilog.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon-box">
+                                    <i data-lucide="settings"></i>
+                                </div>
+                                <div class="highlight-content">
+                                    <h4>Automation & Operations</h4>
+                                    <p>Industrial exposure to complex fare gates and electronic ticketing systems in mass transport environments.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-card-column reveal">
+                        <div class="objective-card glass-card">
+                            <div class="card-accent-line"></div>
+                            <i data-lucide="target" class="objective-icon"></i>
+                            <h3>Career Focus</h3>
+                            <p>
+                                "Eager to contribute as an Electronics Engineer while continuously enhancing technical expertise. Dedicated to solving real-world engineering problems and developing high-fidelity hardware designs."
+                            </p>
+                            <div class="terminal-footer">
+                                <span class="terminal-dot red"></span>
+                                <span class="terminal-dot yellow"></span>
+                                <span class="terminal-dot green"></span>
+                                <span class="terminal-code">root@rslj:~$ cat resume_profile.txt</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Education (Timeline) Section -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Timeline</h2>
+                    <div class="section-subtitle">My professional experiences, internships, and educational milestones.</div>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="timeline-container">
+                    <!-- Left Timeline: Experience -->
+                    <div class="timeline-column reveal">
+                        <h3 class="timeline-column-title">
+                            <i data-lucide="briefcase"></i>
+                            <span>Experience</span>
+                        </h3>
+                        
+                        <div class="timeline-wrapper">
+                            <div class="timeline-item">
+                                <div class="timeline-badge pulse"></div>
+                                <div class="timeline-content glass-card">
+                                    <span class="timeline-date">2024 – 2025</span>
+                                    <h4 class="timeline-role">Cybersecurity Intern</h4>
+                                    <h5 class="timeline-org">NEST Digital</h5>
+                                    <ul class="timeline-tasks">
+                                        <li>Performed web application vulnerability assessments using Burp Suite.</li>
+                                        <li>Conducted threat modelling to identify security risks in software architectures.</li>
+                                        <li>Assisted in documenting security findings and recommending mitigation strategies.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-badge"></div>
+                                <div class="timeline-content glass-card">
+                                    <span class="timeline-date">2025</span>
+                                    <h4 class="timeline-role">Intern</h4>
+                                    <h5 class="timeline-org">Chennai Metro Pvt Limited</h5>
+                                    <ul class="timeline-tasks">
+                                        <li>Worked on Automatic Fare Collection (AFC) systems and observed real-time maintenance operations.</li>
+                                        <li>Assisted engineers in troubleshooting electronic equipment.</li>
+                                        <li>Learned preventive maintenance procedures for metro automation systems.</li>
+                                        <li>Gained exposure to industrial electronics and operational workflows.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right Timeline: Education -->
+                    <div class="timeline-column reveal">
+                        <h3 class="timeline-column-title">
+                            <i data-lucide="graduation-cap"></i>
+                            <span>Education</span>
+                        </h3>
+                        
+                        <div class="timeline-wrapper">
+                            <div class="timeline-item">
+                                <div class="timeline-badge pulse"></div>
+                                <div class="timeline-content glass-card">
+                                    <span class="timeline-date">Undergraduate Degree</span>
+                                    <h4 class="timeline-role">BE ECE</h4>
+                                    <h5 class="timeline-specialty">Bachelor of Engineering (Electronics and Communication)</h5>
+                                    <p class="timeline-org">Loyola-ICAM College of Engineering and Technology, Chennai</p>
+                                    <div class="timeline-performance">
+                                        <span class="perf-label">CGPA:</span>
+                                        <span class="perf-value">7.5 / 10</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-badge"></div>
+                                <div class="timeline-content glass-card">
+                                    <span class="timeline-date">Secondary Education</span>
+                                    <h4 class="timeline-role">HSC (Higher Secondary Certificate)</h4>
+                                    <p class="timeline-org">Counian Matric Hr Sec School, Kovilpatti, Thoothukudi District, Tamilnadu</p>
+                                    <div class="timeline-performance">
+                                        <span class="perf-label">Specialization:</span>
+                                        <span class="perf-value">Science & Mathematics</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Projects</h2>
+                    <div class="section-subtitle">Real-world applications of embedded systems, IoT, and hardware designs.</div>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card reveal">
+                        <div class="project-img-placeholder">
+                            <div class="circuit-nodes-animation"></div>
+                            <i data-lucide="activity" class="project-icon-large"></i>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tags">
+                                <span class="tag">ESP32</span>
+                                <span class="tag">EEG</span>
+                                <span class="tag">Arduino IDE</span>
+                                <span class="tag">Embedded C</span>
+                            </div>
+                            <h3 class="project-name">1. Brain-Impulse Controlled Wheelchair</h3>
+                            <p class="project-desc">
+                                Designed an EEG-based wheelchair using ESP32 and BioAmp EXG Pill. The system processes beta wave signals to control wheelchair movement. Developed a low-cost Brain Computer Interface for individuals with severe motor disabilities.
+                            </p>
+                            <div class="project-link-wrapper">
+                                <span class="project-link-accent">
+                                    <i data-lucide="cpu" class="link-icon"></i>
+                                    <span>BioAmp BCI Interface</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card reveal">
+                        <div class="project-img-placeholder">
+                            <div class="circuit-nodes-animation"></div>
+                            <i data-lucide="banknote" class="project-icon-large"></i>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tags">
+                                <span class="tag">IoT</span>
+                                <span class="tag">Camera Module</span>
+                                <span class="tag">Color Sensor</span>
+                            </div>
+                            <h3 class="project-name">2. Currency Counterfeit Detection</h3>
+                            <p class="project-desc">
+                                Developed an IoT-based currency counterfeit detection system. Utilized a camera module and precise color sensors to verify bill configurations and identify fake currency notes.
+                            </p>
+                            <div class="project-link-wrapper">
+                                <span class="project-link-accent">
+                                    <i data-lucide="scan-line" class="link-icon"></i>
+                                    <span>Anti-Counterfeiting</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card reveal">
+                        <div class="project-img-placeholder">
+                            <div class="circuit-nodes-animation"></div>
+                            <i data-lucide="clock" class="project-icon-large"></i>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tags">
+                                <span class="tag">IoT</span>
+                                <span class="tag">RTC Module</span>
+                                <span class="tag">Microcontrollers</span>
+                            </div>
+                            <h3 class="project-name">3. Automatic Medicine Dispenser</h3>
+                            <p class="project-desc">
+                                Developed an IoT-based automatic medicine dispenser for elderly people. Incorporated a Real-Time Clock (RTC) to dispense medicines at exact pre-scheduled times safely.
+                            </p>
+                            <div class="project-link-wrapper">
+                                <span class="project-link-accent">
+                                    <i data-lucide="heart" class="link-icon"></i>
+                                    <span>Automated Healthcare</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Skills & Abilities</h2>
+                    <div class="section-subtitle">Core competencies, coding languages, hardware, and automation protocols.</div>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Programming Languages -->
+                    <div class="skill-category glass-card reveal">
+                        <h3 class="skill-cat-title">
+                            <i data-lucide="code"></i>
+                            <span>Programming Languages</span>
+                        </h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">C Language</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hardware Languages -->
+                    <div class="skill-category glass-card reveal">
+                        <h3 class="skill-cat-title">
+                            <i data-lucide="drafting-compass"></i>
+                            <span>Hardware Languages</span>
+                        </h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Verilog HDL</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Basics in SystemVerilog</span>
+                                    <span class="skill-percentage">55%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="55%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Communication Protocols -->
+                    <div class="skill-category glass-card reveal">
+                        <h3 class="skill-cat-title">
+                            <i data-lucide="network"></i>
+                            <span>Communication Protocols</span>
+                        </h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">MQTT</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">TCP/IP</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">I2C</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cybersecurity -->
+                    <div class="skill-category glass-card reveal">
+                        <h3 class="skill-cat-title">
+                            <i data-lucide="shield"></i>
+                            <span>Cybersecurity</span>
+                        </h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Burp Suite</span>
+                                    <span class="skill-percentage">70%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="70%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Threat Modeling</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Activities -->
+        <section id="certifications" class="section cert-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Certifications & Activities</h2>
+                    <div class="section-subtitle">Extracurricular leadership and technical credentials.</div>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="cert-grid">
+                    <!-- Certifications Column -->
+                    <div class="cert-column reveal">
+                        <h3 class="cert-column-title">
+                            <i data-lucide="award"></i>
+                            <span>Certifications</span>
+                        </h3>
+                        <div class="cert-card glass-card">
+                            <div class="cert-badge-icon">
+                                <i data-lucide="award" class="gold-badge"></i>
+                            </div>
+                            <div class="cert-details">
+                                <h4>Verilog HDL Fundamentals</h4>
+                                <p class="cert-issuer">Udemy Certification</p>
+                                <p class="cert-date">Completed focusing on Hardware Description Languages, RTL Synthesis, and sequential logic design verification.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activities and Interests Column -->
+                    <div class="cert-column reveal">
+                        <h3 class="cert-column-title">
+                            <i data-lucide="users"></i>
+                            <span>Activities & Interests</span>
+                        </h3>
+                        <div class="activity-timeline">
+                            <div class="activity-card glass-card">
+                                <div class="activity-header">
+                                    <span class="activity-duration">2025 – 2026</span>
+                                    <h4>Technical Head</h4>
+                                    <h5>TEC (The Electronics Club)</h5>
+                                </div>
+                                <p>Supervised laboratory testing projects and conceptual design tasks for the engineering club. Orchestrated hackathons and peer mentoring on IoT development.</p>
+                            </div>
+
+                            <div class="activity-card glass-card">
+                                <div class="activity-header">
+                                    <span class="activity-duration">2024 – 2025</span>
+                                    <h4>NSS Registered Member</h4>
+                                    <h5>National Service Scheme</h5>
+                                </div>
+                                <p>Participated in volunteer projects, digital literacy operations, and social welfare campaigns.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="section-subtitle">Get in touch for recruitment, collaborations, or technical projects.</div>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Contact Information -->
+                    <div class="contact-info-column reveal">
+                        <h3 class="contact-heading">Let's Connect</h3>
+                        <p class="contact-intro">
+                            If you're looking for a dedicated and energetic Electronics and Communication Engineer with a strong work ethic and coding background, feel free to reach out. I am open to full-time roles, research collaborations, and internships.
+                        </p>
+                        
+                        <div class="contact-details-list">
+                            <a href="mailto:ramsiddhaarth.27ec@licet.ac.in" class="contact-detail-item">
+                                <div class="contact-icon">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Email</span>
+                                    <span class="contact-value">ramsiddhaarth.27ec@licet.ac.in</span>
+                                </div>
+                            </a>
+                            
+                            <a href="tel:+919361317271" class="contact-detail-item">
+                                <div class="contact-icon">
+                                    <i data-lucide="phone"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Phone</span>
+                                    <span class="contact-value">+91 9361317271</span>
+                                </div>
+                            </a>
+                            
+                            <a href="https://www.linkedin.com/in/ramsiddhaarth-l-j-194518290/" target="_blank" rel="noopener noreferrer" class="contact-detail-item">
+                                <div class="contact-icon">
+                                    <i data-lucide="linkedin"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">LinkedIn</span>
+                                    <span class="contact-value">linkedin.com/in/ramsiddhaarth-l-j-194518290</span>
+                                </div>
+                            </a>
+
+                            <div class="contact-detail-item">
+                                <div class="contact-icon">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-value">Tamil Nadu, India</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div class="contact-form-column reveal">
+                        <div class="contact-form-card glass-card">
+                            <form id="contact-form" class="contact-form" autocomplete="on">
+                                <div class="form-group">
+                                    <input type="text" id="form-name" name="name" required placeholder=" " class="form-input">
+                                    <label for="form-name" class="form-label">Full Name</label>
+                                    <span class="form-underline"></span>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" id="form-email" name="email" required placeholder=" " class="form-input">
+                                    <label for="form-email" class="form-label">Email Address</label>
+                                    <span class="form-underline"></span>
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" id="form-subject" name="subject" required placeholder=" " class="form-input">
+                                    <label for="form-subject" class="form-label">Subject</label>
+                                    <span class="form-underline"></span>
+                                </div>
+                                <div class="form-group">
+                                    <textarea id="form-message" name="message" rows="5" required placeholder=" " class="form-input form-textarea"></textarea>
+                                    <label for="form-message" class="form-label">Your Message</label>
+                                    <span class="form-underline"></span>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-submit" id="btn-submit-form">
+                                    <span>Send Message</span>
+                                    <i data-lucide="send"></i>
+                                </button>
+                                <div id="form-status" class="form-status" role="alert"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <a href="#hero" class="footer-logo">
+                    <span class="logo-accent">&lt;</span>RSLJ<span class="logo-accent"> /&gt;</span>
+                </a>
+                <p class="footer-tagline">Electronics & Communication Engineer. Bridging logic gates and software applications.</p>
+            </div>
+            
+            <div class="footer-right">
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/in/ramsiddhaarth-l-j-194518290/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                        <i data-lucide="linkedin"></i>
+                    </a>
+                    <a href="mailto:ramsiddhaarth.27ec@licet.ac.in" aria-label="Email Me">
+                        <i data-lucide="mail"></i>
+                    </a>
+                    <a href="tel:+919361317271" aria-label="Call Me">
+                        <i data-lucide="phone"></i>
+                    </a>
+                </div>
+                <p class="copyright">&copy; 2026 Ram Siddhaarth LJ. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scroll-to-top" aria-label="Scroll to Top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- Client Logic JS Script -->
+    <script src="app.js"></script>
+</body>
+</html>
